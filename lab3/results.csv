@@ -1,0 +1,13 @@
+section,model,metric,value,details
+mini-GPT,minigpt_v1,best_val_loss,5.1454,"params=2856000, context=64, layers=4, best_iter=3999"
+mini-GPT,minigpt_v2,best_val_loss,5.082,"params=2864192, context=128, layers=4, best_iter=3999"
+mini-GPT,minigpt_v3,best_val_loss,5.0952,"params=3251776, context=64, layers=6, best_iter=3999"
+compare,distilbert-multi,f1,0.7778,"acc=0.800, params=135.3M, sec/20=0.48"
+compare,bert-nlptown,f1,0.8421,"acc=0.850, params=167.4M, sec/20=0.305"
+settings,bert-nlptown,f1,0.8421,threshold=0.3
+settings,bert-nlptown,f1,0.8421,threshold=0.4
+settings,bert-nlptown,f1,0.8421,threshold=0.5
+settings,bert-nlptown,f1,0.7778,threshold=0.6
+settings,bert-nlptown,f1,0.8235,threshold=0.7
+settings,bert-nlptown,f1,0.8421,lowercase
+settings,bert-nlptown,f1,0.8889,без розділових знаків
